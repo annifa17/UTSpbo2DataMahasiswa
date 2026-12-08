@@ -1,0 +1,7 @@
+Flask
+PyMySQL
+mysql-connector-python
+gunicorn
+requests
+python-dotenv
+pyinstaller
